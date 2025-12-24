@@ -1,0 +1,163 @@
+body {
+    margin: 0;
+    background-color: #1F2937;
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    width: 450px;
+}
+
+h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+h1 span {
+    color: #4ADF86;
+}
+
+p {
+    color: #D5D4D8;
+    font-size: 20px;
+    margin-bottom: 50px;
+}
+
+button {
+    background-color: #10B981;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 35px;
+}
+
+hr {
+    border: 1px solid #3C4451;
+    margin-bottom: 35px;
+}
+
+.password-box-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.password-box {
+    background-color: #273549;
+    width: 200px;
+    height: 40px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #55F991;
+    font-size: 15px;
+}
+
+/* Add these to your existing CSS */
+
+.password-wrapper {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    position: relative; /* This creates a 'home' for absolute children */
+}
+
+.copy-btn {
+    background-image: url('copy.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 20px; /* Adjust this value to make the icon bigger or smaller */
+    background-color: #273549;
+    color: #55F991;
+    border: 1px solid #3C4451;
+    width: 40px;
+    height: 40px;
+    margin-bottom: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background-color 0.5s;
+}
+
+.copy-btn:hover {
+    background-color: #3C4451;
+}
+
+.copy-status {
+    position: absolute;
+    top: 45px; /* Moves it exactly below the 40px button */
+    right: 0;
+    color: #4ADF86;
+    font-size: 11px;
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+    white-space: nowrap;
+    pointer-events: none; /* Ensures it doesn't block clicks */
+}
+
+.visible {
+    opacity: 1; /* Shown when this class is added */
+    transition: opacity 0.3s ease-in-out;
+}
+
+
+/* Adjusting the password-box width to accommodate the button */
+.password-box {
+    width: 160px; /* Reduced from 200px to fit the row better */
+    background-color: #273549;
+    height: 40px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #55F991;
+    font-size: 15px;
+}
+
+.settings-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    background: #273549;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+.setting {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #D5D4D8;
+}
+
+#password-length {
+    width: 50px;
+    background: #1F2937;
+    border: 1px solid #3C4451;
+    color: #4ADF86;
+    padding: 5px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+input[type="checkbox"] {
+    accent-color: #10B981;
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+}
