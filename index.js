@@ -22,6 +22,14 @@ function genRandomPassword() {
     let boolNumbers = document.getElementById("numbers-toggle").checked
     let boolSymbols = document.getElementById("symbols-toggle").checked
 
+    if (length > 20) {
+        length = 20
+        document.getElementById("password-length").value = 20 // This updates the UI so the user sees the correction
+    } else if (length < 8) {
+        length = 8
+        document.getElementById("password-length").value = 8
+    }
+
     // Logic for No Symbols
     if (boolNumbers && !boolSymbols) {
         for (let i = 0; i < length; i++) {
